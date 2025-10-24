@@ -56,3 +56,10 @@ Customize the app to work for you:
 * **SwiftUI:** The entire app is built using Apple's modern UI framework.
 * **SwiftData:** All transactions and user settings are stored locally using SwiftData.
 * **CloudKit:** SwiftData is configured with `.cloudKitDatabase(.automatic)` to seamlessly and privately sync all data to the user's personal iCloud account.
+
+## ⛑️ Get Support
+
+Need help, have feedback, or found a bug? We're here for you!
+
+For any questions or support issues, please send an email to our team at: 
+[mytreasurechest-support@shriansh.com](mailto:mytreasurechest-support@shriansh.com)
